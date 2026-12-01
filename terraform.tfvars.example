@@ -1,0 +1,11 @@
+aws_region = "us-east-1"
+project    = "ask-the-docs"
+
+desired_count = 2
+max_capacity  = 6
+
+db_password        = "change-me-strong-password"
+openrouter_api_key = "sk-or-..."
+
+# Enable HTTPS once you have an ACM cert (e.g. *.example.com):
+# acm_certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/..."
